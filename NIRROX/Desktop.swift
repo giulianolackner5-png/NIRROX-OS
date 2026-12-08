@@ -1,29 +1,22 @@
+
 import SwiftUI
 
 struct Desktop: View {
     var body: some View {
-        NavigationStack {
-            ZStack {
-                Color.black.ignoresSafeArea()
+        VStack {
+            Text("NIRROX OS")
+                .font(.largeTitle)
 
-                VStack(spacing: 25) {
-                    Text("NIRROX OS")
-                        .font(.largeTitle.bold())
-                        .foregroundStyle(.white)
+            Text("Bienvenue")
 
-                    Text("Bienvenue dans ton système")
-                        .foregroundStyle(.gray)
+            Button("Paramètres") {
+                print("Ouverture des paramètres")
+            }
 
-                    NavigationLink("Paramètres") {
-                        Settings()
-                    }
-
-                    NavigationLink("Terminal") {
-                        Terminal()
-                    }
-                }
+            Button("Terminal") {
+                print("Ouverture du terminal")
             }
         }
-        .preferredColorScheme(.dark)
+        .padding()
     }
 }
