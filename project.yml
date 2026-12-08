@@ -1,1 +1,24 @@
 
+name: NIRROX
+
+options:
+  bundleIdPrefix: com.nirrox
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  NIRROX:
+    type: application
+    platform: iOS
+    sources:
+      - path: NIRROX
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nirrox.os
+        PRODUCT_NAME: NIRROX
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: NIRROX OS
+        CODE_SIGNING_ALLOWED: NO
+
